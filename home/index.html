@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WATCH - Streaming Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+<body>
+    <div class="app">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="logo">
+                <i data-feather="play-circle"></i>
+                <span>WATCH</span>
+            </div>
+            
+            <nav class="nav-menu">
+                <a href="/home/index.html" class="nav-item active">
+                    <i data-feather="home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="/favorites/index.html" class="nav-item" id="favoritesLink">
+                    <i data-feather="heart"></i>
+                    <span>Favourites</span>
+                    <span class="favorites-count" id="favoritesCount" style="display: none;">0</span>
+                </a>
+                <a href="/Trending/index.html" class="nav-item">
+                    <i data-feather="trending-up"></i>
+                    <span>Trending</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i data-feather="clock"></i>
+                    <span>Coming soon</span>
+                </a>
+            </nav>
+
+            <div class="nav-divider"></div>
+
+            <nav class="nav-menu">
+                <a href="#" class="nav-item">
+                    <i data-feather="users"></i>
+                    <span>Community</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i data-feather="share-2"></i>
+                    <span>Social</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="#" class="nav-item">
+                    <i data-feather="settings"></i>
+                    <span>Settings</span>
+                </a>
+                <a href="/login/LogIN.html" class="nav-item">
+                    <i data-feather="log-out"></i>
+                    <span>Logout</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content" id="mainContent">
+            <!-- Header -->
+            <header class="header">
+                <button class="sidebar-toggle" id="sidebarToggle">
+                    <i data-feather="menu"></i>
+                </button>
+                <nav class="header-nav">
+                    <a href="#" class="header-nav-item active">Movies</a>
+                    <a href="#" class="header-nav-item">Series</a>
+                    <a href="#" class="header-nav-item">Documentaries</a>
+                </nav>
+                
+                <div class="header-actions">
+                    <button class="header-btn">
+                        <i data-feather="search"></i>
+                    </button>
+                    <button class="header-btn">
+                        <i data-feather="bell"></i>
+                    </button>
+                    <div class="user-profile">
+                        <img src="/home/img/Rectangle 201.png" alt="Imanol" class="user-avatar">
+                        <span class="user-name">Jala</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Content Area -->
+            <div class="content">
+                <!-- Hero Section -->
+                <section class="hero-section" id="heroSection" data-movie-id="harry-potter" data-movie-title="Harry Potter" data-movie-meta="2004 | Mystery | 3 season" data-movie-image="img/Rectangle 201.png">
+                    <div class="hero-background">
+                        <img src="/img/Rectangle 201.png" alt="Harry Potter Background">
+                    </div>
+                    <div class="hero-content">
+                        <div class="hero-info">
+                            <h1 class="hero-title">Harry Potter</h1>
+                            <p class="hero-meta">2004 | Mystery | 3 season</p>
+                            <div class="hero-actions">
+                                <button class="watch-btn">Watch now</button>
+                                <button class="favorite-btn-large">
+                                    <i data-feather="heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                
+                <!-- Trending Section -->
+                <section class="section trending-section" id="trendingSection">
+                    <h2 class="section-title">Trending</h2>
+                    <div class="movies-grid trending-grid">
+                        <div class="movie-card" data-movie-id="godzilla-vs-kong" data-movie-title="Godzilla vs Kong" data-movie-meta="2021 • Action" data-movie-image="img/Rectangle 213 (2).png">
+                            <div class="movie-poster">
+                                <img src="/img/Rectangle 213 (2).png" alt="Godzilla vs Kong">
+                                <button class="play-btn">
+                                    <i data-feather="play"></i>
+                                </button>
+                                <button class="favorite-btn">
+                                    <i data-feather="heart"></i>
+                                </button>
+                            </div>
+                            <div class="movie-info">
+                                <h3 class="movie-title">Godzilla vs Kong</h3>
+                                <p class="movie-meta">2021 • Action</p>
+                            </div>
+                        </div>
+                        <div class="movie-card" data-movie-id="deadpool-wolverine" data-movie-title="Deadpool & Wolverine" data-movie-meta="2024 • Action" data-movie-image="img/Rectangle 213 (6).png">
+                            <div class="movie-poster">
+                                <img src="/img/Rectangle 213 (6).png" alt="Deadpool & Wolverine">
+                                <button class="play-btn">
+                                    <i data-feather="play"></i>
+                                </button>
+                                <button class="favorite-btn">
+                                    <i data-feather="heart"></i>
+                                </button>
+                            </div>
+                            <div class="movie-info">
+                                <h3 class="movie-title">Deadpool & Wolverine</h3>
+                                <p class="movie-meta">2024 • Action</p>
+                            </div>
+                        </div>
+                        <div class="movie-card" data-movie-id="inside-out-2" data-movie-title="Inside Out 2" data-movie-meta="2024 • Animation" data-movie-image="img/Rectangle 213 (3).png">
+                            <div class="movie-poster">
+                                <img src="/img/Rectangle 213 (3).png" alt="Inside Out 2">
+                                <button class="play-btn">
+                                    <i data-feather="play"></i>
+                                </button>
+                                <button class="favorite-btn">
+                                    <i data-feather="heart"></i>
+                                </button>
+                            </div>
+                            <div class="movie-info">
+                                <h3 class="movie-title">Inside Out 2</h3>
+                                <p class="movie-meta">2024 • Animation</p>
+                            </div>
+                        </div>
+                        
+                        <div class="movie-card" data-movie-id="planet-of-the-apes" data-movie-title="Planet of the Apes" data-movie-meta="2024 • Sci-Fi" data-movie-image="img/Rectangle 213 (4).png">
+                            <div class="movie-poster">
+                                <img src="/img/Rectangle 213 (4).png" alt="Planet of the Apes">
+                                <button class="play-btn">
+                                    <i data-feather="play"></i>
+                                </button>
+                                <button class="favorite-btn">
+                                    <i data-feather="heart"></i>
+                                </button>
+                            </div>
+                            <div class="movie-info">
+                                <h3 class="movie-title">Planet of the Apes</h3>
+                                <p class="movie-meta">2024 • Sci-Fi</p>
+                            </div>
+                        </div>
+                        <div class="movie-card" data-movie-id="blade-runner-2049" data-movie-title="Blade Runner 2049" data-movie-meta="2017 • Sci-Fi" data-movie-image="img/movie2.png">
+                            <div class="movie-poster">
+                                <img src="/img/9d13dfc4-340d-43ec-bd2e-559e0219bbfb.jpg" alt="Blade Runner 2049">
+                                <button class="play-btn">
+                                    <i data-feather="play"></i>
+                                </button>
+                                <button class="favorite-btn">
+                                    <i data-feather="heart"></i>
+                                </button>
+                            </div>
+                            <div class="movie-info">
+                                <h3 class="movie-title">Blade Runner 2049</h3>
+                                <p class="movie-meta">2017 • Sci-Fi</p>
+                            </div>
+                        </div>
+                        <div class="movie-card" data-movie-id="the-dark-knight" data-movie-title="The Dark Knight" data-movie-meta="2008 • Action" data-movie-image="img/movie1.png">
+                            <div class="movie-poster">
+                                <img src="/img/The_Dark_Knight_(2008_film).jpg" alt="The Dark Knight">
+                                <button class="play-btn">
+                                    <i data-feather="play"></i>
+                                </button>
+                                <button class="favorite-btn">
+                                    <i data-feather="heart"></i>
+                                </button>
+                            </div>
+                            <div class="movie-info">
+                                <h3 class="movie-title">The Dark Knight</h3>
+                                <p class="movie-meta">2008 • Action</p>
+                            </div>
+                        </div>
+                        
+                        <div class="movie-card" data-movie-id="avatar" data-movie-title="Avatar" data-movie-meta="2009 • Fantasy" data-movie-image="img/movie6.png">
+                            <div class="movie-poster">
+                                <img src="/img/4691827.jpg" alt="Avatar">
+                                <button class="play-btn">
+                                    <i data-feather="play"></i>
+                                </button>
+                                <button class="favorite-btn">
+                                    <i data-feather="heart"></i>
+                                </button>
+                            </div>
+                            <div class="movie-info">
+                                <h3 class="movie-title">Avatar</h3>
+                                <p class="movie-meta">2009 • Fantasy</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Continue Watching Section -->
+                <section class="section continue-section" id="continueSection">
+                    <h2 class="section-title">Continue watching</h2>
+                    <div class="movies-grid continue-grid">
+                        <div class="movie-card" data-movie-id="the-gentleman" data-movie-title="The Gentleman" data-movie-meta="2019 • Crime" data-movie-image="img/Rectangle 215.png">
+                            <div class="movie-poster">
+                                <img src="/img/Rectangle 215.png" alt="The Gentleman">
+                                <button class="play-btn">
+                                    <i data-feather="play"></i>
+                                </button>
+                                <button class="favorite-btn">
+                                    <i data-feather="heart"></i>
+                                </button>
+                            </div>
+                            <div class="movie-info">
+                                <h3 class="movie-title">The Gentleman</h3>
+                                <p class="movie-meta">2019 • Crime</p>
+                            </div>
+                        </div>
+                        <div class="movie-card" data-movie-id="the-conjuring" data-movie-title="The Conjuring" data-movie-meta="2013 • Horror" data-movie-image="img/Rectangle 216.png">
+                            <div class="movie-poster">
+                                <img src="/img/Rectangle 216.png" alt="The Conjuring">
+                                <button class="play-btn">
+                                    <i data-feather="play"></i>
+                                </button>
+                                <button class="favorite-btn">
+                                    <i data-feather="heart"></i>
+                                </button>
+                            </div>
+                            <div class="movie-info">
+                                <h3 class="movie-title">The Conjuring</h3>
+                                <p class="movie-meta">2013 • Horror</p>
+                            </div>
+                        </div>
+                        <div class="movie-card" data-movie-id="mysterious-cave" data-movie-title="Mysterious Cave" data-movie-meta="2023 • Mystery" data-movie-image="img/Rectangle 217.png">
+                            <div class="movie-poster">
+                                <img src="/img/Rectangle 217.png" alt="Mysterious Cave">
+                                <button class="play-btn">
+                                    <i data-feather="play"></i>
+                                </button>
+                                <button class="favorite-btn">
+                                    <i data-feather="heart"></i>
+                                </button>
+                            </div>
+                            <div class="movie-info">
+                                <h3 class="movie-title">Mysterious Cave</h3>
+                                <p class="movie-meta">2023 • Mystery</p>
+                            </div>
+                        </div>
+                        <div class="movie-card" data-movie-id="interstellar" data-movie-title="Interstellar" data-movie-meta="2014 • Adventure" data-movie-image="img/movie8.png">
+                            <div class="movie-poster">
+                                <img src="/img/Interstellar_film_poster.jpg" alt="Interstellar">
+                                <button class="play-btn">
+                                    <i data-feather="play"></i>
+                                </button>
+                                <button class="favorite-btn">
+                                    <i data-feather="heart"></i>
+                                </button>
+                            </div>
+                            <div class="movie-info">
+                                <h3 class="movie-title">Interstellar</h3>
+                                <p class="movie-meta">2014 • Adventure</p>
+                            </div>
+                        </div>
+                        <div class="movie-card" data-movie-id="the-hangover" data-movie-title="The Hangover" data-movie-meta="2009 • Comedy" data-movie-image="img/movie4.png">
+                            <div class="movie-poster">
+                                <img src="/img/the-hangover.jpg" alt="The Hangover">
+                                <button class="play-btn">
+                                    <i data-feather="play"></i>
+                                </button>
+                                <button class="favorite-btn">
+                                    <i data-feather="heart"></i>
+                                </button>
+                            </div>
+                            <div class="movie-info">
+                                <h3 class="movie-title">The Hangover</h3>
+                                <p class="movie-meta">2009 • Comedy</p>
+                            </div>
+                        </div>
+                        <div class="movie-card" data-movie-id="the-shawshank-redemption" data-movie-title="The Shawshank Redemption" data-movie-meta="1994 • Drama" data-movie-image="img/movie5.png">
+                            <div class="movie-poster">
+                                <img src="/img/ShawshankRedemptionMoviePoster.jpg" alt="The Shawshank Redemption">
+                                <button class="play-btn">
+                                    <i data-feather="play"></i>
+                                </button>
+                                <button class="favorite-btn">
+                                    <i data-feather="heart"></i>
+                                </button>
+                            </div>
+                            <div class="movie-info">
+                                <h3 class="movie-title">The Shawshank Redemption</h3>
+                                <p class="movie-meta">1994 • Drama</p>
+                            </div>
+                        </div>
+                        <div class="movie-card" data-movie-id="it-chapter-two" data-movie-title="It Chapter Two" data-movie-meta="2019 • Horror" data-movie-image="img/movie3.png">
+                            <div class="movie-poster">
+                                <img src="/img/images.jpg" alt="It Chapter Two">
+                                <button class="play-btn">
+                                    <i data-feather="play"></i>
+                                </button>
+                                <button class="favorite-btn">
+                                    <i data-feather="heart"></i>
+                                </button>
+                            </div>
+                            <div class="movie-info">
+                                <h3 class="movie-title">It Chapter Two</h3>
+                                <p class="movie-meta">2019 • Horror</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Favorites Section -->
+                <section class="section favorites-section" id="favoritesSection" style="display: none;">
+                    <h2 class="section-title">Favourites</h2>
+                    <div class="movies-grid" id="favoritesGrid">
+                        <!-- Favorites will be populated by JavaScript -->
+                    </div>
+                    <div class="empty-favorites" id="emptyFavorites" style="display: none;">
+                        <div class="empty-state">
+                            <i data-feather="heart"></i>
+                            <h3>No favorites yet</h3>
+                            <p>Start adding movies to your favorites by clicking the heart icon</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <!-- Footer Section -->
+    <footer class="footer" id="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <i data-feather="play-circle"></i>
+                    <span>WATCH</span>
+                </div>
+                <p class="footer-description">Your ultimate streaming destination for movies, series, and documentaries.</p>
+                <div class="footer-social">
+                    <a href="#" class="social-link">
+                        <i data-feather="facebook"></i>
+                    </a>
+                    <a href="#" class="social-link">
+                        <i data-feather="twitter"></i>
+                    </a>
+                    <a href="#" class="social-link">
+                        <i data-feather="instagram"></i>
+                    </a>
+                    <a href="#" class="social-link">
+                        <i data-feather="youtube"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4 class="footer-title">Browse</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Movies</a></li>
+                    <li><a href="#">Series</a></li>
+                    <li><a href="#">Documentaries</a></li>
+                    <li><a href="#">Trending</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4 class="footer-title">Support</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4 class="footer-title">Account</h4>
+                <ul class="footer-links">
+                    <li><a href="#">My Profile</a></li>
+                    <li><a href="#">Subscription</a></li>
+                    <li><a href="#">Watchlist</a></li>
+                    <li><a href="#">Settings</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 WATCH. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Cookies</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/naim.js"></script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>

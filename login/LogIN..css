@@ -1,0 +1,133 @@
+
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: var(--background-dark);
+  color: var(--text-light);
+  overflow: hidden;
+}
+
+.background-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot%202025-07-18%20105745-Qfq9LxnCkidsjjr4We6devZ0PwdIW7.png");
+  background-size: cover;
+  background-position: center;
+  animation: zoom-pan 15s ease-in-out infinite alternate;
+  z-index: -1;
+  transition: 0s;
+}
+
+@keyframes zoom-pan {
+  0% {
+    transform: scale(1) translate(0, 0);
+  }
+  100% {
+    transform: scale(1.1) translate(10px, 10px);
+  }
+}
+
+.card {
+  background: rgba(0, 0, 0, 0.4); /* şəffaf qutu */
+  padding: 40px;
+  border-radius: 16px;
+  text-align: center;
+  width: 300px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.logo-icon {
+  width: 32px;
+  height: 32px;
+  color: #fff;
+}
+
+.logo-text {
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.subtitle {
+  font-size: 16px;
+  margin-bottom: 20px;
+  color: #ddd;
+}
+
+.login-button {
+  padding: 10px 20px;
+  background-color: #7f00ff;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-button:hover {
+  background-color: #5a00b3;
+}
+
+.signup-text {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #fff; /* qaralıq problemi buradaydı */
+}
+
+.signup-link {
+  color: #c77dff;
+  text-decoration: none;
+}
+
+.signup-link:hover {
+  text-decoration: underline;
+}
+
+#watching-text {
+  margin-top: 15px;
+  display: none;
+  font-style: italic;
+  color: #9be7ff;
+  transition: opacity 0.5s ease;
+}
+
+#watching-text.show {
+  display: block;
+  opacity: 1;
+}
+
+@keyframes fadeIn {
+  from {
+    transform: translateY(-30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+@import url('https://unpkg.com/lucide@latest');
+
+:root {
+  --text-light: #ffffff;
+  --background-dark: #000000;
+}

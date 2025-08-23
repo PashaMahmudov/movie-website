@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WATCH - Streaming Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+    <div class="app">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i data-feather="play-circle"></i>
+                <span>WATCH</span>
+            </div>
+            
+            <nav class="nav-menu">
+                <a href="../home/index.html" class="nav-item">
+                    <i data-feather="home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="index.html" class="nav-item active">
+                    <i data-feather="heart"></i>
+                    <span>Favourites</span>
+                </a>
+                <a href="../Trending/index.html" class="nav-item">
+                    <i data-feather="trending-up"></i>
+                    <span>Trending</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i data-feather="clock"></i>
+                    <span>Coming soon</span>
+                </a>
+            </nav>
+
+            <div class="nav-divider"></div>
+
+            <nav class="nav-menu">
+                <a href="#" class="nav-item">
+                    <i data-feather="users"></i>
+                    <span>Community</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i data-feather="share-2"></i>
+                    <span>Social</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="#" class="nav-item">
+                    <i data-feather="settings"></i>
+                    <span>Settings</span>
+                </a>
+                <a href="/login/LogIN.html" class="nav-item">
+                    <i data-feather="log-out"></i>
+                    <span>Logout</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <nav class="header-nav">
+                    <a href="#" class="header-nav-item active">Movies</a>
+                    <a href="#" class="header-nav-item">Series</a>
+                    <a href="#" class="header-nav-item">Documentaries</a>
+                </nav>
+                
+                <div class="header-actions">
+                    <button class="header-btn">
+                        <i data-feather="search"></i>
+                    </button>
+                    <button class="header-btn">
+                        <i data-feather="bell"></i>
+                    </button>
+                    <div class="user-profile">
+                        <img src="/placeholder.svg?height=32&width=32" alt="Imanol" class="user-avatar">
+                        <span class="user-name">Imanol</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Content Area -->
+            <div class="content">
+                <!-- Favourites Section -->
+                <section class="section">
+                    <h2 class="section-title">Favourites</h2>
+                    <div class="movies-grid favourites-grid">
+                        <div class="movie-card">
+                            <div class="movie-poster">
+                                <img src="/img/Rectangle 215 (1).png" alt="Moonfall">
+                                <button class="play-btn">
+                                    <i data-feather="play"></i>
+                                </button>
+                                <button class="favorite-btn active">
+                                    <i data-feather="heart"></i>
+                                </button>
+                            </div>
+                            <div class="movie-info">
+                                <h3 class="movie-title">Moonfall</h3>
+                                <p class="movie-meta">2022 | Action</p>
+                            </div>
+                        </div>
+
+                        <div class="movie-card">
+                            <div class="movie-poster">
+                                <img src="/img/Rectangle 227.png" alt="Black Adam">
+                                <button class="play-btn">
+                                    <i data-feather="play"></i>
+                                </button>
+                                <button class="favorite-btn active">
+                                    <i data-feather="heart"></i>
+                                </button>
+                            </div>
+                            <div class="movie-info">
+                                <h3 class="movie-title">Black Adam</h3>
+                                <p class="movie-meta">2022 | Action</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+   <script src="/naim.js"></script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
